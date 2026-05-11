@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Clases/Clases.csproj" />
+  <Project Path="Ejecicion/Ejecicion.csproj" />
+  <Project Path="FOR/FOR.csproj" />
+</Solution>
